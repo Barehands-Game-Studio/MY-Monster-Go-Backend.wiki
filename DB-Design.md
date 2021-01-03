@@ -1,3 +1,5 @@
+Decide to use Firebase Realtime Database because our api should read/write frequently but the amount of data transfer should be small. The pricing plan of the Firebase Realtime Database is base on amount of data transferred.  
+  
 **User ID**  
 **User Name**  
 **User Email**  
